@@ -1,0 +1,40 @@
+.poster-wrapper {
+  position: relative;
+  overflow: hidden;
+  background-color: #111827;
+}
+
+.poster-wrapper img {
+  transition: transform 0.35s ease;
+}
+
+.abhi-card:hover .poster-wrapper img {
+  transform: scale(1.04);
+}
+
+.poster-rating-pill {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background: rgba(11, 15, 25, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #fff;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.poster-status-pill {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 0.72rem;
+  letter-spacing: 0.03em;
+}
+
+.ticket-stub {
+  background: linear-gradient(135deg, #131a2a 0%, #1b2438 100%);
+  border: 1px dashed rgba(244, 63, 94, 0.45);
+  border-radius: 16px;
+}

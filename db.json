@@ -1,0 +1,1151 @@
+{
+  "movies": [
+    {
+      "id": "1",
+      "title": "Interstellar",
+      "tagline": "Mankind was born on Earth. It was never meant to die here.",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/rAiYTfKGqDCRIIqo664sY9XZIvQ.jpg",
+      "trailerUrl": "https://www.youtube.com/embed/zSWdZVtXT7E",
+      "language": "English",
+      "languages": [
+        "English",
+        "Hindi",
+        "Tamil",
+        "Telugu"
+      ],
+      "genres": [
+        "Sci-Fi",
+        "Adventure",
+        "Drama"
+      ],
+      "releaseDate": "2014-11-07",
+      "status": "Now Showing",
+      "duration": "2h 49m",
+      "certification": "UA",
+      "rating": 8.7,
+      "votes": "2.3M",
+      "basePrice": 220,
+      "formats": [
+        "IMAX 2D",
+        "2D"
+      ],
+      "locations": [
+        "Kochi",
+        "Bengaluru",
+        "Mumbai",
+        "Delhi",
+        "Chennai",
+        "Hyderabad"
+      ],
+      "theaters": [
+        {
+          "name": "PVR Lulu Mall",
+          "location": "Kochi",
+          "format": "IMAX 2D",
+          "showtimes": [
+            "10:30 AM",
+            "02:15 PM",
+            "06:45 PM",
+            "10:00 PM"
+          ]
+        },
+        {
+          "name": "PVR Forum Rex",
+          "location": "Bengaluru",
+          "format": "IMAX 2D",
+          "showtimes": [
+            "11:00 AM",
+            "03:30 PM",
+            "07:45 PM"
+          ]
+        },
+        {
+          "name": "PVR ICON Phoenix",
+          "location": "Mumbai",
+          "format": "2D",
+          "showtimes": [
+            "12:15 PM",
+            "05:00 PM",
+            "09:30 PM"
+          ]
+        },
+        {
+          "name": "Sathyam Cinemas",
+          "location": "Chennai",
+          "format": "2D",
+          "showtimes": [
+            "10:00 AM",
+            "04:15 PM",
+            "08:30 PM"
+          ]
+        }
+      ],
+      "cast": [
+        {
+          "name": "Matthew McConaughey",
+          "role": "Joseph Cooper"
+        },
+        {
+          "name": "Anne Hathaway",
+          "role": "Dr. Amelia Brand"
+        },
+        {
+          "name": "Jessica Chastain",
+          "role": "Murph"
+        }
+      ],
+      "description": "A team of explorers travels through a wormhole in space in an attempt to ensure humanity's survival.",
+      "bookedSeats": {
+        "Bengaluru|PVR Forum Rex|07:45 PM": [
+          "D5",
+          "D6",
+          "E5"
+        ]
+      },
+      "reviews": [
+        {
+          "reviewerName": "Arjun M.",
+          "rating": 5,
+          "comment": "A spectacular and moving sci-fi experience.",
+          "date": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Inception",
+      "tagline": "Your mind is the scene of the crime.",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/oYuLEt3zVCKq57qu2F8dT7NIa6f.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/s3TBrRGB1iav7gFOCNx3H31MoES.jpg",
+      "trailerUrl": "https://www.youtube.com/embed/YoHD9XEInc0",
+      "language": "English",
+      "languages": [
+        "English",
+        "Hindi",
+        "Tamil",
+        "Telugu"
+      ],
+      "genres": [
+        "Sci-Fi",
+        "Thriller",
+        "Action"
+      ],
+      "releaseDate": "2010-07-16",
+      "status": "Now Showing",
+      "duration": "2h 28m",
+      "certification": "UA",
+      "rating": 8.8,
+      "votes": "2.7M",
+      "basePrice": 200,
+      "formats": [
+        "2D",
+        "Dolby Atmos"
+      ],
+      "locations": [
+        "Kochi",
+        "Bengaluru",
+        "Mumbai",
+        "Delhi",
+        "Chennai",
+        "Hyderabad"
+      ],
+      "theaters": [
+        {
+          "name": "PVR Lulu Mall",
+          "location": "Kochi",
+          "format": "Dolby Atmos",
+          "showtimes": [
+            "10:15 AM",
+            "01:45 PM",
+            "06:30 PM",
+            "09:45 PM"
+          ]
+        },
+        {
+          "name": "PVR Vega City",
+          "location": "Bengaluru",
+          "format": "Dolby Atmos",
+          "showtimes": [
+            "11:30 AM",
+            "04:00 PM",
+            "08:15 PM"
+          ]
+        },
+        {
+          "name": "PVR Phoenix",
+          "location": "Mumbai",
+          "format": "2D",
+          "showtimes": [
+            "12:00 PM",
+            "04:45 PM",
+            "09:00 PM"
+          ]
+        }
+      ],
+      "cast": [
+        {
+          "name": "Leonardo DiCaprio",
+          "role": "Dom Cobb"
+        },
+        {
+          "name": "Joseph Gordon-Levitt",
+          "role": "Arthur"
+        },
+        {
+          "name": "Elliot Page",
+          "role": "Ariadne"
+        }
+      ],
+      "description": "A skilled extractor is offered a chance to regain his old life by planting an idea in a target's subconscious.",
+      "bookedSeats": {},
+      "reviews": [
+        {
+          "reviewerName": "Meera S.",
+          "rating": 5,
+          "comment": "Complex, inventive and brilliantly staged.",
+          "date": "2026-11-21"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Oppenheimer",
+      "tagline": "The world forever changes.",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/fm6KqXpk3M2HVveHwCrBSSBaO0V.jpg",
+      "trailerUrl": "https://www.youtube.com/embed/uYPbbksJorg",
+      "language": "English",
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "genres": [
+        "Drama",
+        "History",
+        "Biography"
+      ],
+      "releaseDate": "2023-07-21",
+      "status": "Now Showing",
+      "duration": "3h",
+      "certification": "UA",
+      "rating": 8.3,
+      "votes": "900K",
+      "basePrice": 250,
+      "formats": [
+        "IMAX 70mm",
+        "2D"
+      ],
+      "locations": [
+        "Bengaluru",
+        "Mumbai",
+        "Delhi",
+        "Chennai",
+        "Hyderabad"
+      ],
+      "theaters": [
+        {
+          "name": "PVR IMAX Vega City",
+          "location": "Bengaluru",
+          "format": "IMAX 70mm",
+          "showtimes": [
+            "10:00 AM",
+            "02:30 PM",
+            "07:00 PM"
+          ]
+        },
+        {
+          "name": "PVR ICON Phoenix",
+          "location": "Mumbai",
+          "format": "2D",
+          "showtimes": [
+            "12:30 PM",
+            "05:45 PM",
+            "09:15 PM"
+          ]
+        },
+        {
+          "name": "Palazzo Cinemas",
+          "location": "Chennai",
+          "format": "2D",
+          "showtimes": [
+            "11:15 AM",
+            "04:30 PM",
+            "08:45 PM"
+          ]
+        }
+      ],
+      "cast": [
+        {
+          "name": "Cillian Murphy",
+          "role": "J. Robert Oppenheimer"
+        },
+        {
+          "name": "Emily Blunt",
+          "role": "Kitty Oppenheimer"
+        },
+        {
+          "name": "Robert Downey Jr.",
+          "role": "Lewis Strauss"
+        }
+      ],
+      "description": "The story of J. Robert Oppenheimer and his role in the development of the atomic bomb.",
+      "bookedSeats": {},
+      "reviews": [
+        {
+          "reviewerName": "Rahul K.",
+          "rating": 5,
+          "comment": "Dense, powerful and unforgettable.",
+          "date": "2026-11-18"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "RRR",
+      "tagline": "Rise, roar, revolt.",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/wE0I6efAW4cDDmZQWtwZMOW44EJ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/i0Y0wP8H6SRgjr6QmuwbtQbS24D.jpg",
+      "trailerUrl": "https://www.youtube.com/embed/NgBoMJy386M",
+      "language": "Telugu",
+      "languages": [
+        "Telugu",
+        "Tamil",
+        "Hindi",
+        "Malayalam",
+        "Kannada"
+      ],
+      "genres": [
+        "Action",
+        "Drama",
+        "Historical"
+      ],
+      "releaseDate": "2022-03-25",
+      "status": "Now Showing",
+      "duration": "3h 5m",
+      "certification": "UA",
+      "rating": 7.8,
+      "votes": "170K",
+      "basePrice": 190,
+      "formats": [
+        "2D",
+        "Dolby Atmos"
+      ],
+      "locations": [
+        "Hyderabad",
+        "Bengaluru",
+        "Chennai",
+        "Mumbai",
+        "Delhi",
+        "Kochi"
+      ],
+      "theaters": [
+        {
+          "name": "AMB Cinemas",
+          "location": "Hyderabad",
+          "format": "Dolby Atmos",
+          "showtimes": [
+            "10:30 AM",
+            "02:45 PM",
+            "07:15 PM",
+            "10:30 PM"
+          ]
+        },
+        {
+          "name": "PVR Orion Mall",
+          "location": "Bengaluru",
+          "format": "2D",
+          "showtimes": [
+            "11:45 AM",
+            "05:30 PM",
+            "09:45 PM"
+          ]
+        },
+        {
+          "name": "Sathyam Cinemas",
+          "location": "Chennai",
+          "format": "2D",
+          "showtimes": [
+            "12:15 PM",
+            "06:00 PM",
+            "10:00 PM"
+          ]
+        }
+      ],
+      "cast": [
+        {
+          "name": "N.T. Rama Rao Jr.",
+          "role": "Komaram Bheem"
+        },
+        {
+          "name": "Ram Charan",
+          "role": "Alluri Sitarama Raju"
+        },
+        {
+          "name": "Alia Bhatt",
+          "role": "Sita"
+        }
+      ],
+      "description": "A fictional epic following two legendary Indian revolutionaries and their fight against British rule.",
+      "bookedSeats": {},
+      "reviews": [
+        {
+          "reviewerName": "Sneha P.",
+          "rating": 5,
+          "comment": "Grand spectacle with enormous heart.",
+          "date": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "Jawan",
+      "tagline": "A soldier fights for a nation.",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/jFt1gS4BGHlK8xt76Y81Alp4dbt.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/um4mjqQyJlGkcvdCi1j4G9X6PhA.jpg",
+      "trailerUrl": "https://www.youtube.com/embed/MwM6v_b5mU",
+      "language": "Hindi",
+      "languages": [
+        "Hindi",
+        "Tamil",
+        "Telugu"
+      ],
+      "genres": [
+        "Action",
+        "Thriller",
+        "Drama"
+      ],
+      "releaseDate": "2023-09-07",
+      "status": "Now Showing",
+      "duration": "2h 50m",
+      "certification": "UA",
+      "rating": 7,
+      "votes": "85K",
+      "basePrice": 180,
+      "formats": [
+        "2D",
+        "Dolby Atmos"
+      ],
+      "locations": [
+        "Mumbai",
+        "Delhi",
+        "Bengaluru",
+        "Hyderabad",
+        "Chennai"
+      ],
+      "theaters": [
+        {
+          "name": "PVR Juhu",
+          "location": "Mumbai",
+          "format": "Dolby Atmos",
+          "showtimes": [
+            "10:45 AM",
+            "03:15 PM",
+            "07:45 PM"
+          ]
+        },
+        {
+          "name": "PVR Select Citywalk",
+          "location": "Delhi",
+          "format": "2D",
+          "showtimes": [
+            "11:30 AM",
+            "04:30 PM",
+            "09:00 PM"
+          ]
+        },
+        {
+          "name": "PVR Orion Mall",
+          "location": "Bengaluru",
+          "format": "2D",
+          "showtimes": [
+            "12:00 PM",
+            "05:15 PM",
+            "09:30 PM"
+          ]
+        }
+      ],
+      "cast": [
+        {
+          "name": "Shah Rukh Khan",
+          "role": "Azad / Vikram Rathore"
+        },
+        {
+          "name": "Nayanthara",
+          "role": "Narmada"
+        },
+        {
+          "name": "Vijay Sethupathi",
+          "role": "Kalee"
+        }
+      ],
+      "description": "A vigilante seeks to correct social injustices and avenge wrongs against his family and country.",
+      "bookedSeats": {
+        "Mumbai|PVR Juhu|10:45 AM": []
+      },
+      "reviews": [
+        {
+          "reviewerName": "Kiran S.",
+          "rating": 4,
+          "comment": "High-energy mass entertainment.",
+          "date": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Vikram",
+      "tagline": "Once a legend, always a legend.",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/ihjsoa6p8VEr0vIF95SZ0JBEbZ6.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/qN3M0e7v3qZQnQ4HqL9DkXwA.jpg",
+      "trailerUrl": "https://www.youtube.com/embed/OKBMCL-frPU",
+      "language": "Tamil",
+      "languages": [
+        "Tamil",
+        "Telugu",
+        "Hindi",
+        "Malayalam"
+      ],
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "releaseDate": "2022-06-03",
+      "status": "Now Showing",
+      "duration": "2h 54m",
+      "certification": "UA",
+      "rating": 8.3,
+      "votes": "74K",
+      "basePrice": 190,
+      "formats": [
+        "2D",
+        "Dolby Atmos"
+      ],
+      "locations": [
+        "Chennai",
+        "Kochi",
+        "Bengaluru",
+        "Hyderabad",
+        "Mumbai"
+      ],
+      "theaters": [
+        {
+          "name": "Sathyam Cinemas",
+          "location": "Chennai",
+          "format": "Dolby Atmos",
+          "showtimes": [
+            "09:45 AM",
+            "01:15 PM",
+            "05:30 PM",
+            "09:15 PM"
+          ]
+        },
+        {
+          "name": "PVR Lulu Mall",
+          "location": "Kochi",
+          "format": "2D",
+          "showtimes": [
+            "11:15 AM",
+            "03:45 PM",
+            "08:00 PM"
+          ]
+        },
+        {
+          "name": "PVR Orion Mall",
+          "location": "Bengaluru",
+          "format": "2D",
+          "showtimes": [
+            "12:00 PM",
+            "04:30 PM",
+            "08:45 PM"
+          ]
+        }
+      ],
+      "cast": [
+        {
+          "name": "Kamal Haasan",
+          "role": "Vikram"
+        },
+        {
+          "name": "Vijay Sethupathi",
+          "role": "Sandhanam"
+        },
+        {
+          "name": "Fahadh Faasil",
+          "role": "Amar"
+        }
+      ],
+      "description": "A black-ops agent hunts a group of masked vigilantes behind a series of murders and a drug racket.",
+      "bookedSeats": {},
+      "reviews": [
+        {
+          "reviewerName": "Arun V.",
+          "rating": 5,
+          "comment": "Stylish action and a brilliant lead trio.",
+          "date": "2026-11-10"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "title": "Kantara",
+      "tagline": "Be assured, every tale has a truth.",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/9kZSZlmj0nxxYvrBhKcs615xUIL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/4iQh1p9n4H3pGfP1nA3R2lM.jpg",
+      "trailerUrl": "https://www.youtube.com/embed/qM0zINLpJLs",
+      "language": "Kannada",
+      "languages": [
+        "Kannada",
+        "Tamil",
+        "Telugu",
+        "Malayalam",
+        "Hindi"
+      ],
+      "genres": [
+        "Action",
+        "Drama",
+        "Thriller"
+      ],
+      "releaseDate": "2022-09-30",
+      "status": "Now Showing",
+      "duration": "2h 28m",
+      "certification": "UA",
+      "rating": 8.2,
+      "votes": "95K",
+      "basePrice": 180,
+      "formats": [
+        "2D",
+        "Dolby Atmos"
+      ],
+      "locations": [
+        "Bengaluru",
+        "Mumbai",
+        "Chennai",
+        "Hyderabad",
+        "Kochi"
+      ],
+      "theaters": [
+        {
+          "name": "INOX Garuda Mall",
+          "location": "Bengaluru",
+          "format": "Dolby Atmos",
+          "showtimes": [
+            "10:30 AM",
+            "02:15 PM",
+            "06:30 PM",
+            "09:30 PM"
+          ]
+        },
+        {
+          "name": "PVR Chennai Citi Centre",
+          "location": "Chennai",
+          "format": "2D",
+          "showtimes": [
+            "11:45 AM",
+            "04:15 PM",
+            "08:30 PM"
+          ]
+        }
+      ],
+      "cast": [
+        {
+          "name": "Rishab Shetty",
+          "role": "Shiva"
+        },
+        {
+          "name": "Sapthami Gowda",
+          "role": "Leela"
+        },
+        {
+          "name": "Achyuth Kumar",
+          "role": "Devendra Suttoor"
+        }
+      ],
+      "description": "A fiery and courageous man clashes with a principled forest officer over a protected piece of land.",
+      "bookedSeats": {
+        "Bengaluru|INOX Garuda Mall|10:30 AM": []
+      },
+      "reviews": [
+        {
+          "reviewerName": "Divya R.",
+          "rating": 5,
+          "comment": "Myth, tradition and raw action blend beautifully.",
+          "date": "2026-11-16"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "title": "The Batman",
+      "tagline": "Unmask the truth.",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/74xTEgt7R36Fpooo50r9T25onhq.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/b0PlSFdDwbyK0cf5RxwDpaOJQvQ.jpg",
+      "trailerUrl": "https://www.youtube.com/embed/mqqft2x_Aa4",
+      "language": "English",
+      "languages": [
+        "English",
+        "Hindi",
+        "Tamil",
+        "Telugu"
+      ],
+      "genres": [
+        "Crime",
+        "Action",
+        "Mystery"
+      ],
+      "releaseDate": "2022-03-04",
+      "status": "Now Showing",
+      "duration": "2h 56m",
+      "certification": "UA",
+      "rating": 7.8,
+      "votes": "900K",
+      "basePrice": 220,
+      "formats": [
+        "IMAX 2D",
+        "2D"
+      ],
+      "locations": [
+        "Delhi",
+        "Mumbai",
+        "Bengaluru",
+        "Chennai",
+        "Hyderabad"
+      ],
+      "theaters": [
+        {
+          "name": "PVR Select Citywalk",
+          "location": "Delhi",
+          "format": "IMAX 2D",
+          "showtimes": [
+            "10:00 AM",
+            "02:30 PM",
+            "07:00 PM"
+          ]
+        },
+        {
+          "name": "PVR ICON Phoenix",
+          "location": "Mumbai",
+          "format": "2D",
+          "showtimes": [
+            "11:15 AM",
+            "05:30 PM",
+            "09:45 PM"
+          ]
+        },
+        {
+          "name": "PVR Vega City",
+          "location": "Bengaluru",
+          "format": "2D",
+          "showtimes": [
+            "12:00 PM",
+            "04:45 PM",
+            "08:30 PM"
+          ]
+        }
+      ],
+      "cast": [
+        {
+          "name": "Robert Pattinson",
+          "role": "Bruce Wayne / Batman"
+        },
+        {
+          "name": "Zoë Kravitz",
+          "role": "Selina Kyle"
+        },
+        {
+          "name": "Paul Dano",
+          "role": "Edward Nashton"
+        }
+      ],
+      "description": "A reclusive vigilante follows a killer's clues through Gotham, uncovering corruption tied to his own family.",
+      "bookedSeats": {},
+      "reviews": [
+        {
+          "reviewerName": "Nikhil J.",
+          "rating": 5,
+          "comment": "Dark, atmospheric and gripping.",
+          "date": "2026-11-14"
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "title": "3 Idiots",
+      "tagline": "All is well.",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/66A9MqXOyVFCssoloscw79z8Tew.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/qg0Mf1xWQ9cG1nXlVvKjH5qv.jpg",
+      "trailerUrl": "https://www.youtube.com/embed/K0eDlFX1IpI",
+      "language": "Hindi",
+      "languages": [
+        "Hindi",
+        "Tamil",
+        "Telugu"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "releaseDate": "2009-12-25",
+      "status": "Now Showing",
+      "duration": "2h 51m",
+      "certification": "U",
+      "rating": 8.4,
+      "votes": "450K",
+      "basePrice": 160,
+      "formats": [
+        "2D"
+      ],
+      "locations": [
+        "Delhi",
+        "Mumbai",
+        "Bengaluru",
+        "Hyderabad",
+        "Kochi",
+        "Chennai"
+      ],
+      "theaters": [
+        {
+          "name": "PVR Directors Cut",
+          "location": "Delhi",
+          "format": "2D",
+          "showtimes": [
+            "11:30 AM",
+            "03:00 PM",
+            "06:45 PM",
+            "10:00 PM"
+          ]
+        },
+        {
+          "name": "INOX R-City",
+          "location": "Mumbai",
+          "format": "2D",
+          "showtimes": [
+            "12:15 PM",
+            "04:15 PM",
+            "08:00 PM"
+          ]
+        },
+        {
+          "name": "PVR Koramangala",
+          "location": "Bengaluru",
+          "format": "2D",
+          "showtimes": [
+            "01:30 PM",
+            "07:15 PM"
+          ]
+        }
+      ],
+      "cast": [
+        {
+          "name": "Aamir Khan",
+          "role": "Rancho"
+        },
+        {
+          "name": "R. Madhavan",
+          "role": "Farhan"
+        },
+        {
+          "name": "Sharman Joshi",
+          "role": "Raju"
+        }
+      ],
+      "description": "Two friends search for their lost college companion while recalling their university years and his unconventional philosophy.",
+      "bookedSeats": {},
+      "reviews": [
+        {
+          "reviewerName": "Rhea M.",
+          "rating": 5,
+          "comment": "Funny, heartfelt and endlessly rewatchable.",
+          "date": "2026-11-12"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Drishyam 2",
+      "tagline": "The truth has more than one face.",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/sACyr4aoAiOr97HvevgcxDmOYVL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6m7kJ3iK8jY3r8WQ2iR5qA.jpg",
+      "trailerUrl": "https://www.youtube.com/embed/cxA2y9Tgl7o",
+      "language": "Hindi",
+      "languages": [
+        "Hindi",
+        "Malayalam",
+        "Tamil",
+        "Telugu"
+      ],
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "releaseDate": "2022-11-18",
+      "status": "Now Showing",
+      "duration": "2h 20m",
+      "certification": "UA",
+      "rating": 8,
+      "votes": "42K",
+      "basePrice": 170,
+      "formats": [
+        "2D",
+        "Dolby Atmos"
+      ],
+      "locations": [
+        "Mumbai",
+        "Delhi",
+        "Bengaluru",
+        "Hyderabad",
+        "Kochi"
+      ],
+      "theaters": [
+        {
+          "name": "PVR Juhu",
+          "location": "Mumbai",
+          "format": "2D",
+          "showtimes": [
+            "11:00 AM",
+            "03:30 PM",
+            "07:30 PM"
+          ]
+        },
+        {
+          "name": "PVR Select Citywalk",
+          "location": "Delhi",
+          "format": "2D",
+          "showtimes": [
+            "12:30 PM",
+            "05:00 PM",
+            "09:15 PM"
+          ]
+        },
+        {
+          "name": "PVR Lulu Mall",
+          "location": "Kochi",
+          "format": "Dolby Atmos",
+          "showtimes": [
+            "10:45 AM",
+            "04:45 PM",
+            "08:45 PM"
+          ]
+        }
+      ],
+      "cast": [
+        {
+          "name": "Ajay Devgn",
+          "role": "Vijay Salgaonkar"
+        },
+        {
+          "name": "Akshaye Khanna",
+          "role": "IG Tarun Ahlawat"
+        },
+        {
+          "name": "Tabu",
+          "role": "Meera Deshmukh"
+        }
+      ],
+      "description": "Vijay's family continues to live under the shadow of a past crime as investigators devise a new plan to expose the truth.",
+      "bookedSeats": {},
+      "reviews": [
+        {
+          "reviewerName": "Sam N.",
+          "rating": 4,
+          "comment": "A tense, carefully constructed thriller.",
+          "date": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "title": "K.G.F: Chapter 2",
+      "tagline": "Violence, violence, violence.",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/khNVygolU0TxLIDWff5tQlAhZ23.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/4l9pVjzqR5hE2Hj2M0KqvQ.jpg",
+      "trailerUrl": "https://www.youtube.com/embed/bcfoR6i2n1Q",
+      "language": "Kannada",
+      "languages": [
+        "Kannada",
+        "Hindi",
+        "Tamil",
+        "Telugu",
+        "Malayalam"
+      ],
+      "genres": [
+        "Action",
+        "Drama",
+        "Crime"
+      ],
+      "releaseDate": "2022-04-14",
+      "status": "Now Showing",
+      "duration": "2h 48m",
+      "certification": "UA",
+      "rating": 8.3,
+      "votes": "145K",
+      "basePrice": 200,
+      "formats": [
+        "2D",
+        "Dolby Atmos"
+      ],
+      "locations": [
+        "Bengaluru",
+        "Hyderabad",
+        "Chennai",
+        "Mumbai",
+        "Delhi",
+        "Kochi"
+      ],
+      "theaters": [
+        {
+          "name": "PVR Orion Mall",
+          "location": "Bengaluru",
+          "format": "Dolby Atmos",
+          "showtimes": [
+            "10:15 AM",
+            "02:00 PM",
+            "06:30 PM",
+            "09:45 PM"
+          ]
+        },
+        {
+          "name": "AMB Cinemas",
+          "location": "Hyderabad",
+          "format": "2D",
+          "showtimes": [
+            "11:30 AM",
+            "04:00 PM",
+            "08:30 PM"
+          ]
+        },
+        {
+          "name": "Sathyam Cinemas",
+          "location": "Chennai",
+          "format": "2D",
+          "showtimes": [
+            "12:15 PM",
+            "05:15 PM",
+            "09:15 PM"
+          ]
+        }
+      ],
+      "cast": [
+        {
+          "name": "Yash",
+          "role": "Rocky"
+        },
+        {
+          "name": "Sanjay Dutt",
+          "role": "Adheera"
+        },
+        {
+          "name": "Raveena Tandon",
+          "role": "Ramika Sen"
+        }
+      ],
+      "description": "Rocky rises as the ruler of the Kolar Gold Fields while powerful enemies unite against him.",
+      "bookedSeats": {},
+      "reviews": [
+        {
+          "reviewerName": "Aditya P.",
+          "rating": 5,
+          "comment": "A ferocious and stylish mass epic.",
+          "date": "2026-11-18"
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "title": "Spirited Away",
+      "tagline": "The tunnel led Chihiro to a mysterious town.",
+      "poster": "https://image.tmdb.org/t/p/w600_and_h900_bestv2/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg",
+      "trailerUrl": "https://www.youtube.com/embed/ByXuk9QqQkk",
+      "language": "Japanese",
+      "languages": [
+        "Japanese",
+        "English",
+        "Hindi"
+      ],
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Adventure"
+      ],
+      "releaseDate": "2001-07-20",
+      "status": "Now Showing",
+      "duration": "2h 5m",
+      "certification": "U",
+      "rating": 8.6,
+      "votes": "900K",
+      "basePrice": 180,
+      "formats": [
+        "2D"
+      ],
+      "locations": [
+        "Mumbai",
+        "Delhi",
+        "Bengaluru",
+        "Chennai",
+        "Hyderabad",
+        "Kochi"
+      ],
+      "theaters": [
+        {
+          "name": "PVR Juhu",
+          "location": "Mumbai",
+          "format": "2D",
+          "showtimes": [
+            "10:30 AM",
+            "01:45 PM",
+            "06:15 PM"
+          ]
+        },
+        {
+          "name": "PVR Select Citywalk",
+          "location": "Delhi",
+          "format": "2D",
+          "showtimes": [
+            "11:15 AM",
+            "03:30 PM",
+            "07:45 PM"
+          ]
+        },
+        {
+          "name": "PVR Forum Rex",
+          "location": "Bengaluru",
+          "format": "2D",
+          "showtimes": [
+            "12:30 PM",
+            "05:00 PM",
+            "08:30 PM"
+          ]
+        }
+      ],
+      "cast": [
+        {
+          "name": "Rumi Hiiragi",
+          "role": "Chihiro (Japanese voice)"
+        },
+        {
+          "name": "Miyu Irino",
+          "role": "Haku (Japanese voice)"
+        },
+        {
+          "name": "Mari Natsuki",
+          "role": "Yubaba (Japanese voice)"
+        }
+      ],
+      "description": "A young girl enters a world ruled by gods, witches and spirits, where humans are changed into animals.",
+      "bookedSeats": {},
+      "reviews": [
+        {
+          "reviewerName": "Maya L.",
+          "rating": 5,
+          "comment": "A beautifully handcrafted fantasy classic.",
+          "date": "2026-11-13"
+        }
+      ]
+    }
+  ],
+  "watchlist": [],
+  "bookings": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}

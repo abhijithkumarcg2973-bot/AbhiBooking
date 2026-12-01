@@ -1,0 +1,193 @@
+:root {
+  --abhi-bg: #0b0f19;
+  --abhi-surface: #131a2a;
+  --abhi-surface-2: #1b2438;
+  --abhi-border: rgba(255, 255, 255, 0.1);
+  --abhi-accent: #e11d48;
+  --abhi-accent-hover: #be123c;
+  --abhi-gold: #fbbf24;
+  --abhi-text: #f8fafc;
+  --abhi-muted: #94a3b8;
+}
+
+body {
+  background-color: var(--abhi-bg);
+  color: var(--abhi-text);
+  min-height: 100vh;
+  padding-top: 76px;
+}
+
+.abhi-navbar {
+  background: rgba(11, 15, 25, 0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--abhi-border);
+}
+
+.abhi-brand-badge {
+  background: linear-gradient(135deg, #e11d48, #f43f5e);
+  color: #fff;
+  border-radius: 10px;
+  padding: 6px 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.abhi-btn-primary {
+  background-color: var(--abhi-accent) !important;
+  border-color: var(--abhi-accent) !important;
+  color: #fff !important;
+  font-weight: 600;
+}
+
+.abhi-btn-primary:hover,
+.abhi-btn-primary:focus {
+  background-color: var(--abhi-accent-hover) !important;
+  border-color: var(--abhi-accent-hover) !important;
+}
+
+.abhi-card {
+  background-color: var(--abhi-surface) !important;
+  border: 1px solid var(--abhi-border) !important;
+  color: var(--abhi-text) !important;
+  border-radius: 14px !important;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.abhi-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(225, 29, 72, 0.5) !important;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+}
+
+.abhi-panel {
+  background-color: var(--abhi-surface);
+  border: 1px solid var(--abhi-border);
+  border-radius: 16px;
+}
+
+.abhi-hero {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid var(--abhi-border);
+  min-height: 360px;
+  background-size: cover;
+  background-position: center;
+}
+
+.abhi-hero-overlay {
+  background: linear-gradient(
+    90deg,
+    rgba(11, 15, 25, 0.96) 0%,
+    rgba(11, 15, 25, 0.82) 55%,
+    rgba(11, 15, 25, 0.45) 100%
+  );
+  min-height: 360px;
+}
+
+.abhi-chip {
+  background-color: var(--abhi-surface-2);
+  border: 1px solid var(--abhi-border);
+  color: var(--abhi-text);
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.abhi-chip:hover {
+  border-color: var(--abhi-accent);
+}
+
+.abhi-chip.active {
+  background-color: var(--abhi-accent);
+  border-color: var(--abhi-accent);
+  color: #fff;
+  font-weight: 600;
+}
+
+.abhi-input,
+.abhi-select {
+  background-color: var(--abhi-surface-2) !important;
+  border: 1px solid var(--abhi-border) !important;
+  color: var(--abhi-text) !important;
+}
+
+.abhi-input::placeholder {
+  color: var(--abhi-muted) !important;
+}
+
+.abhi-input:focus,
+.abhi-select:focus {
+  border-color: var(--abhi-accent) !important;
+  box-shadow: 0 0 0 0.2rem rgba(225, 29, 72, 0.25) !important;
+}
+
+/* Cinema Seat Map */
+.cinema-screen {
+  height: 10px;
+  width: 75%;
+  max-width: 480px;
+  margin: 0 auto;
+  border-top: 4px solid #38bdf8;
+  border-radius: 50% 50% 0 0;
+  box-shadow: 0 -8px 24px rgba(56, 189, 248, 0.45);
+}
+
+.seat-btn {
+  width: 34px;
+  height: 32px;
+  border-radius: 6px 6px 3px 3px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  border: 1px solid rgba(148, 163, 184, 0.45);
+  background-color: #1e293b;
+  color: #e2e8f0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s ease;
+  padding: 0;
+}
+
+.seat-btn.vip {
+  border-color: rgba(251, 191, 36, 0.65);
+}
+
+.seat-btn:hover:not(:disabled) {
+  border-color: #22c55e;
+  transform: scale(1.06);
+}
+
+.seat-btn.selected {
+  background-color: #22c55e;
+  border-color: #22c55e;
+  color: #052e16;
+}
+
+.seat-btn.booked {
+  background-color: #334155;
+  border-color: #334155;
+  color: #64748b;
+  cursor: not-allowed;
+  text-decoration: line-through;
+}
+
+.seat-aisle {
+  width: 22px;
+  display: inline-block;
+}
+
+.abhi-table {
+  --bs-table-bg: transparent;
+  --bs-table-color: var(--abhi-text);
+  --bs-table-border-color: var(--abhi-border);
+}
+
+.abhi-footer {
+  background-color: #070a12;
+  border-top: 1px solid var(--abhi-border);
+}

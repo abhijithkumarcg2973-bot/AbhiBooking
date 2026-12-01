@@ -1,59 +1,138 @@
-import React from 'react'
-import { FaFacebook } from "react-icons/fa";
-import { FaTwitter } from "react-icons/fa";
-import { FaWhatsapp } from "react-icons/fa";
-import { FaInstagram } from "react-icons/fa";
-import { MdEmail } from "react-icons/md";
+import { faFilm } from "@fortawesome/free-solid-svg-icons";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { useState } from "react";
+import {
+  FaFacebook,
+  FaInstagram,
+  FaTwitter,
+  FaWhatsapp,
+} from "react-icons/fa";
 import { IoCall } from "react-icons/io5";
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faTruckFast } from '@fortawesome/free-solid-svg-icons';
-
-
+import { MdEmail } from "react-icons/md";
+import { Link } from "react-router-dom";
+import Swal from "sweetalert2";
 
 function Footer() {
+  const [email, setEmail] = useState("");
+
+  const handleSubscribe = (e) => {
+    e.preventDefault();
+    if (!email.trim()) return;
+    Swal.fire({
+      title: "Subscribed!",
+      text: `Weekly showtime alerts will be sent to ${email}.`,
+      icon: "success",
+      confirmButtonText: "Awesome",
+    });
+    setEmail("");
+  };
+
   return (
-    <div className='container-fluid bg-primary text-light p-5'>
-   <div className="row">
-   <div className='col-lg-4'>
-    <div className="d-flex align-items-center gap-2 mb-4">
-            <h4 className="mb-0"> <FontAwesomeIcon icon={faTruckFast} className='me-2'/>DailyCart</h4>
+    <footer className="abhi-footer text-light py-5 mt-5">
+      <div className="container">
+        <div className="row g-4">
+          <div className="col-lg-4">
+            <div className="d-flex align-items-center gap-2 mb-3">
+              <span className="abhi-brand-badge">
+                <FontAwesomeIcon icon={faFilm} />
+              </span>
+              <h4 className="mb-0 fw-bold">
+                Abhi<span style={{ color: "#fb7185" }}>Book</span>
+              </h4>
+            </div>
+            <p className="text-secondary small">
+              Your seamless movie ticket booking destination across India.
+              Discover Now Showing &amp; Upcoming releases by city, language,
+              and release date with interactive seat selection.
+            </p>
+            <p className="text-secondary small mb-0">
+              All ticket prices shown in INR (₹) • Powered by React, Redux
+              Toolkit &amp; JSON Server.
+            </p>
           </div>
-    <p>Designed and built with all the love in the world by the Luminar team with the help of our contributors.</p>
-    <p>Code licensed Luminar.docs CC BY 3.0.</p>
-    <p>Currently v5.3.2</p>
-   </div>
-   <div className='col-lg-2'>
-    <h4 className='mb-4'>Links</h4>
-    <p className='mb-0'>Home</p>
-    <p className='mb-0'>Wishlist</p>
-    <p className='mb-0'>Cart</p>
-   </div>
-   <div className='col-lg-3'>
-    <h4 className='mb-4'>Guides</h4>
-    <p className='mb-0'>React</p>
-    <p className='mb-0'>React Bootstrap</p>
-    <p>React Router</p>
-   </div>
-   <div className='col-lg-3'>
-    <h4 className='mb-4'>Contact Us</h4>
-    <div className='d-flex w-75 mb-3'>
-      <input type="email" placeholder='Email Here' className='form-control rounded' style={{ backgroundColor: 'white' }}/>
-      <span className='ms-2'>→</span>
-    </div>
-    <div className='d-flex gap-2'>
-      <FaFacebook />
-      <FaTwitter />
-      <FaWhatsapp />
-      <FaInstagram />
-      <MdEmail />
-      <IoCall />
-    </div>
-   </div>
-   </div>
-   <h4 className='text-center mt-2'>Copyright &copy; August 2025 Batch,Daily Cart. Built with React Redux.</h4>
-   </div>
-    
-  )
+
+          <div className="col-6 col-lg-2">
+            <h5 className="mb-3 fw-semibold">Explore</h5>
+            <ul className="list-unstyled d-flex flex-column gap-2 small">
+              <li>
+                <Link to="/" className="text-decoration-none text-secondary">
+                  Movies
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/wishlist"
+                  className="text-decoration-none text-secondary"
+                >
+                  Watchlist
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/cart"
+                  className="text-decoration-none text-secondary"
+                >
+                  Booking Bag
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/bookings"
+                  className="text-decoration-none text-secondary"
+                >
+                  My Tickets
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          <div className="col-6 col-lg-3">
+            <h5 className="mb-3 fw-semibold">Cities &amp; Formats</h5>
+            <p className="mb-1 text-secondary small">
+              Kochi • Bengaluru • Mumbai
+            </p>
+            <p className="mb-1 text-secondary small">
+              Delhi • Chennai • Hyderabad
+            </p>
+            <p className="mb-0 text-secondary small">
+              IMAX 3D • Dolby Atmos • 4DX • 2D
+            </p>
+          </div>
+
+          <div className="col-lg-3">
+            <h5 className="mb-3 fw-semibold">Showtime Alerts</h5>
+            <form onSubmit={handleSubscribe} className="d-flex gap-2 mb-3">
+              <input
+                type="email"
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+                placeholder="Enter your email"
+                className="form-control form-control-sm abhi-input"
+                required
+              />
+              <button type="submit" className="btn btn-sm abhi-btn-primary">
+                Go
+              </button>
+            </form>
+            <div className="d-flex gap-3 fs-5 text-secondary">
+              <FaFacebook />
+              <FaTwitter />
+              <FaWhatsapp />
+              <FaInstagram />
+              <MdEmail />
+              <IoCall />
+            </div>
+          </div>
+        </div>
+
+        <hr className="border-secondary opacity-25 my-4" />
+        <p className="text-center text-secondary small mb-0">
+          Copyright &copy; {new Date().getFullYear()} AbhiBook. Built with React,
+          Redux Toolkit &amp; JSON Server.
+        </p>
+      </div>
+    </footer>
+  );
 }
 
-export default Footer
+export default Footer;
